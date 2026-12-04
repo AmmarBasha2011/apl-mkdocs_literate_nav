@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_literate_nav",
+  "package": "mkdocs-literate-nav",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_literate_nav — مكتبة mkdocs_literate_nav للغة APL للغة APL",
+  "description": "مكتبة mkdocs_literate_nav للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_literate_nav.",
+  "entry": "mkdocs_literate_nav_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-literate-nav"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_literate_nav"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_literate_nav"
+}
